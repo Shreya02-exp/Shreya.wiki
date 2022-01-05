@@ -1,6 +1,0 @@
-# ENGINEERING EXPLORATION
-_**## PROJECT MANAGEMENT**_
-
-|SL.NO|NAME|USN|ROLL NO.|
-|-----|----|---|--------|
-|01|soundarya|01FE21BES227|1636|
