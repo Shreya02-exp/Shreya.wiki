@@ -1,0 +1,24 @@
+# WELCOME EVERYONE
+
+## ENGINEERING EXPLORATION
+
+### PROJECT MANAGEMENT
+
+**_DESCRIPTION_**
+
+> 1.  NAME:SHREYA PRABHU
+> 1.  ADDRESS:H NO.35,SHAKTI NAGAR,GOKUL ROAD, HUBLI.
+> 1.  HOBBIES: TRAVELLING, DRAWING
+> 1.  DOB:24 JANUARY 2002
+> 1. EMAIL ID:devidasprabhu12@gmail.com
+
+**_TABULAR FORM_**
+
+|SL NO.|ROLL NO|STUDENT USN|BRANCH|DIVISION|
+|------|-------|-----------|------|--------|
+|1|1637|01FE21BEC228|ELECTRONIC AND COMMUNICATION|P|
+
+  
+ ![](https://www.nicepng.com/png/detail/950-9505494_engineering-management-cartoon.png)
+
+
